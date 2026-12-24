@@ -28,3 +28,7 @@ Yes, Helix is free.
 #### Is this a virus?
 
 No lol this is not a virus, Don't believe me? The project is open source and you can look at all the code or put it directly into virus total.
+
+## Support
+
+If this is useful to you, you can [buy me a coffee](https://buymeacoffee.com/a9am).
